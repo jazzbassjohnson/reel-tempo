@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Reel Tempo",
+  "version": "1.0.0",
+  "description": "Add slow-motion playback controls to the Instagram Reel already open in your browser.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Reel Tempo"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+Y"
+      }
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
